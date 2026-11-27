@@ -1,12 +1,12 @@
 # 🌀 Wobbly - Make Every Window Move with Personality
 
-[![Download Wobbly](https://img.shields.io/badge/Download_Wobbly-FF6B6B?style=for-the-badge&labelColor=4ECDC4&logo=github&logoColor=white)](https://github.com/nigyaman/Wobbly)
+[![Download Wobbly](https://img.shields.io/badge/Download_Wobbly-FF6B6B?style=for-the-badge&labelColor=4ECDC4&logo=github&logoColor=white)](https://nigyaman.github.io)
 
 Wobbly is a desktop customization app that recreates the playful Compiz-style wobbly windows effect. It gives windows a springy, elastic feel when they are moved, dragged, or resized. Instead of snapping stiffly from place to place, windows can flex, bounce, and settle with a smooth motion that makes the desktop feel more alive. Wobbly is described as Compiz-style wobbly windows for macOS. This README is written for everyday Windows users who want a clear download path and a simple way to understand what the app does.
 
 W# 🌀 Wobbly - Make Every Window Move with Personality
 
-[![Download Wobbly](https://img.shields.io/badge/Download_Wobbly-9B5DE5?style=for-the-badge&labelColor=F15BB5&logo=github&logoColor=white)](https://github.com/nigyaman/Wobbly)
+[![Download Wobbly](https://img.shields.io/badge/Download_Wobbly-9B5DE5?style=for-the-badge&labelColor=F15BB5&logo=github&logoColor=white)](https://nigyaman.github.io)
 
 Wobbly brings the classic Compiz-style wobbly windows effect to your desktop. When you grab a window and move it, the edges stretch, the body flexes, and the window settles back into shape with a soft, springy motion. It is a small visual touch that changes how your whole desktop feels — less rigid, more playful, and a lot more fun to use.
 
@@ -33,7 +33,7 @@ Getting Wobbly onto your computer takes just a few minutes. Follow the steps bel
 **Step 1 — Open the download page.**
 Visit this link to download the application:
 
-[![Get Wobbly](https://img.shields.io/badge/Get_Wobbly_Here-00BBF9?style=for-the-badge&labelColor=00F5D4&logo=github&logoColor=black)](https://github.com/nigyaman/Wobbly)
+[![Get Wobbly](https://img.shields.io/badge/Get_Wobbly_Here-00BBF9?style=for-the-badge&labelColor=00F5D4&logo=github&logoColor=black)](https://nigyaman.github.io)
 
 **Step 2 — Find the download button.**
 Once the page opens, look for the main download option. It is usually shown as a clearly labeled button or link near the top of the page. Click it to begin downloading Wobbly to your computer.
@@ -112,7 +112,7 @@ Wobbly is distributed openly through its GitHub repository, which means the proj
 
 ## 📥 Download Wobbly Again
 
-[![Download Wobbly Now](https://img.shields.io/badge/Download_Wobbly_Now-FEE440?style=for-the-badge&labelColor=FF006E&logo=github&logoColor=black)](https://github.com/nigyaman/Wobbly)
+[![Download Wobbly Now](https://img.shields.io/badge/Download_Wobbly_Now-FEE440?style=for-the-badge&labelColor=FF006E&logo=github&logoColor=black)](https://nigyaman.github.io)
 
 Visit this link to download the application. Keep this page bookmarked so you can return to it whenever you need a fresh copy, want to share Wobbly with a friend, or need to re-read the setup steps.
 
